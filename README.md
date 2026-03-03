@@ -1,4 +1,4 @@
 # meu-primeiro-repo
 Meu primeiro repositório na aula de Pesquisa e inovação
 
-ALterando o repositorio REMOTAMENTE :)
+Alterando o repositório REMOTAMENTE :)
